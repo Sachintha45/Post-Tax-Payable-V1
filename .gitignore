@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Credentials / environment
+.env
+.env.*
+
+# Deploy artifacts
+archive.zip
+.scp/
+Makefile*.mta
+mta_archives
+mta-*
+.*_mta_build_tmp
+
+# OS / editor
+.DS_Store
+Thumbs.db

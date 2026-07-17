@@ -1,0 +1,32 @@
+{
+  "generationParameters": {
+    "generationDate": "Tue Jul 07 2026 00:53:42 GMT+0530 (India Standard Time)",
+    "generatorPlatform": "Visual Studio Code",
+    "serviceType": "SAP System (ABAP On-Premise)",
+    "metadataFilename": "",
+    "serviceUrl": "https://vhmtyds4ci.sap.mtygroup.com:44300/sap/opu/odata4/sap/zui_fi_e_210_taxpay_o4/srvd/sap/zui_fi_e_210_srv/0001/",
+    "appName": "zfi_e_210",
+    "appTitle": "Post Tax Payable",
+    "appDescription": "Post Tax Payable",
+    "appNamespace": "zfie210",
+    "ui5Theme": "sap_horizon",
+    "ui5Version": "1.108.41",
+    "enableEslint": false,
+    "enableTypeScript": false,
+    "showMockDataInfo": true,
+    "generatorVersion": "1.20.2",
+    "template": "List Report Page V4",
+    "generatorName": "SAP Fiori Application Generator",
+    "entityRelatedConfig": [
+      {
+        "type": "Main Entity",
+        "value": "Header"
+      },
+      {
+        "type": "Navigation Entity",
+        "value": "None"
+      }
+    ],
+    "launchText": "To launch the generated application, run the following from the generated application root folder:\n\n```\n    npm start\n```"
+  }
+}
